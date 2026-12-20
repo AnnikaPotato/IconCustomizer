@@ -1,0 +1,26 @@
+<Database>
+  <IconDefinitions>
+    <Update>
+      <Where ID="UNIT_ARMY_COMMANDER"/>
+      <Set Path="fs://game/Icon-Customizer/resources/unitflag_commander.png"/>
+    </Update>
+  </IconDefinitions>
+  <IconDefinitions>
+    <Update>
+      <Where ID="UNIT_FLEET_COMMANDER"/>
+      <Set Path="fs://game/Icon-Customizer/resources/unitflag_naval_commander.png"/>
+    </Update>
+  </IconDefinitions>
+  <IconDefinitions>
+    <Update>
+      <Where ID="UNIT_SCOUT"/>
+      <Set Path="fs://game/Icon-Customizer/resources/unitflag_scout.png"/>
+    </Update>
+  </IconDefinitions>
+  <IconDefinitions>
+    <Update>
+      <Where ID="UNIT_SETTLER"/>
+      <Set Path="fs://game/Icon-Customizer/resources/unitflag_settler.png"/>
+    </Update>
+  </IconDefinitions>
+</Database>

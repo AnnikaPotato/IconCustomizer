@@ -1,6 +1,12 @@
 
 .unit-flag__shape {
-  transform: scale(1.4);
+  transform: scale(1.3) !important;
+}
+
+.unit-flag--civilian .unit-flag__icon,
+.unit-flag--civilian .unit-flag__half-icon {
+  top: 10% !important;
+  transform: scale(0.8) !important;
 }
 
 .unit-flag__icon {

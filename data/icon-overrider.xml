@@ -1,0 +1,26 @@
+<Database>
+  <IconDefinitions>
+    <Update>
+      <Where ID="UNIT_MERCHANT"/>
+      <Set Path="fs://game/Icon-Customizer/resources/unitflag_merchant.png"/>
+    </Update>
+  </IconDefinitions>
+  <IconDefinitions>
+    <Update>
+      <Where ID="UNIT_MISSIONARY"/>
+      <Set Path="fs://game/Icon-Customizer/resources/unitflag_missionary.png"/>
+    </Update>
+  </IconDefinitions>
+  <IconDefinitions>
+    <Update>
+      <Where ID="UNIT_SCOUT"/>
+      <Set Path="fs://game/Icon-Customizer/resources/unitflag_scout.png"/>
+    </Update>
+  </IconDefinitions>
+  <IconDefinitions>
+    <Update>
+      <Where ID="UNIT_SETTLER"/>
+      <Set Path="fs://game/Icon-Customizer/resources/unitflag_settler.png"/>
+    </Update>
+  </IconDefinitions>
+</Database>

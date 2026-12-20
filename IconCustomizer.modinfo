@@ -30,18 +30,5 @@
 				</UIScripts>
 			</Actions>
 		</ActionGroup>
-		<ActionGroup id="anpo-icon-customizer-overrider" scope="game" criteria="always">
-			<Properties>
-				<LoadOrder>10000</LoadOrder>
-			</Properties>
-			<Actions>
-				<UpdateIcons>
-					<Item>data/icon-overrider.xml</Item>
-				</UpdateIcons>
-			</Actions>
-		</ActionGroup>
 	</ActionGroups>
-	<Files>
-		<File>resources/unitflag_scout.png</File>
-	</Files>
 </Mod>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="Icon-Customizer" version="1.0" xmlns="ModInfo">
+	<Properties>
+		<Name>Icon-Customizer</Name>
+		<Description>Customize the icons in the game interface for a more personalized experience.</Description>
+		<Authors>AnPo</Authors>
+		<EnabledByDefault>1</EnabledByDefault>
+		<Package>AnPoIconCustomizer</Package>
+		<AffectsSavedGames>0</AffectsSavedGames>
+	</Properties>
+
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME" />
+	</Dependencies>
+
+	<ActionCriteria>
+		<Criteria id="always">
+			<AlwaysMet />
+		</Criteria>
+	</ActionCriteria>
+
+	<ActionGroups>
+		<ActionGroup id="anpo-icon-customizer" scope="game" criteria="always">
+			<Properties>
+				<LoadOrder>5678</LoadOrder>
+			</Properties>
+			<Actions>
+				<UIScripts>
+					<Item>ui/icon-customizer.js</Item>
+				</UIScripts>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+	<Files>
+		<File>ui/icon-customizer.js</File>
+		<File>ui/icon-customizer.css</File>
+	</Files>
+</Mod>

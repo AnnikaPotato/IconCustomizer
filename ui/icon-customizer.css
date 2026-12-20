@@ -1,0 +1,14 @@
+
+.unit-flag__shape {
+  transform: scale(1.4);
+}
+
+.unit-flag__icon {
+    left: 10% !important;
+    top: 10% !important;
+    width: 80% !important;
+    height: 80% !important;
+    background-size: contain !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}

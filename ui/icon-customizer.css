@@ -1,3 +1,22 @@
+.unit-flag {
+  width: 0.11rem;
+  height: 0.11rem;
+}
+
+.unit-flag__shape--outer {
+  transform: scale(1.3) !important;
+}
+.unit-flag--combat .unit-flag__shape--outer {
+  transform: scale(1.3) !important;
+}
+
+.unit-flag--civilian .unit-flag__shape--outer {
+  transform: scale(1.3) !important;
+}
+
+.unit-flag--army .unit-flag__shape--outer {
+  transform: scale(1.3) !important;
+}
 
 .unit-flag__shape {
   transform: scale(1.3) !important;

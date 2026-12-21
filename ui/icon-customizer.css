@@ -18,6 +18,10 @@
   transform: scale(1.3) !important;
 }
 
+.unit-flag__shadow {
+  transform: scale(1.3) !important;
+}
+
 .unit-flag__shape {
   transform: scale(1.3) !important;
 }
